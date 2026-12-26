@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Explore Makayla Gleeson’s marketing portfolio: campaign analytics, social media, email marketing, branding, web experiences and presentation design.">
+<title>Makayla Gleeson | Marketing Intelligence &amp; Creative Portfolio</title>
+<link rel="icon" type="image/svg+xml" href="logo.svg">
+<style>
+@font-face{font-family:Manrope;src:url(fonts/Manrope_400Regular.ttf) format("truetype");font-weight:400;font-display:swap}
+@font-face{font-family:Manrope;src:url(fonts/Manrope_700Bold.ttf) format("truetype");font-weight:700;font-display:swap}
+@font-face{font-family:Inter;src:url(fonts/Inter_400Regular.ttf) format("truetype");font-weight:400;font-display:swap}
+@font-face{font-family:Inter;src:url(fonts/Inter_700Bold.ttf) format("truetype");font-weight:700;font-display:swap}
+:root{--paper:#F7F6F2;--ink:#24272B;--blue:#354C65;--clay:#B87358;--mist:#DDE3E8;--muted:#555C66;--rule:#D4D5D2;--max:1320px}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:Inter,Arial,sans-serif;margin:0;background:var(--paper);color:var(--ink);font-size:16px;line-height:1.65}
+a{color:inherit;text-decoration:none}
+a:focus-visible,button:focus-visible{outline:3px solid var(--clay);outline-offset:5px}
+h1,h2,h3,p{margin:0}
+h1,h2,h3{font-family:Manrope,Arial,sans-serif;font-weight:700;line-height:1.13;letter-spacing:-.047em}
+.wrap{width:min(calc(100% - 112px),var(--max));margin-inline:auto}
+.skip{position:absolute;top:-70px;left:16px;background:var(--blue);color:#fff;padding:12px;z-index:99}
+.skip:focus{top:8px}
+.header{border-bottom:1px solid var(--rule)}
+.header-inner{display:flex;align-items:center;justify-content:space-between;min-height:90px;gap:36px}
+.brand{display:flex;align-items:center;gap:14px}
+.brand img{width:54px;height:54px}
+.brand-text{font:700 18px/1.12 Manrope,sans-serif;letter-spacing:-.045em}
+.nav{display:flex;align-items:center;gap:32px;font-size:14px;font-weight:700}
+.nav a{padding:8px 0;position:relative}
+.nav a:not(.nav-contact):hover{color:var(--blue)}
+.nav-contact{border:1px solid var(--blue);padding:9px 19px!important;border-radius:4px}
+.nav-contact:hover{background:var(--blue);color:var(--paper)}
+.hero{padding:76px 0 68px;display:grid;grid-template-columns:minmax(0,1.65fr) minmax(0,.75fr);column-gap:55px;align-items:end}
+.eyebrow{font-size:12px;letter-spacing:.17em;text-transform:uppercase;font-weight:700;color:var(--blue);display:flex;align-items:center;gap:10px;margin-bottom:22px}
+.dot{width:8px;height:8px;background:var(--clay);display:inline-block;flex-shrink:0}
+h1{font-size:clamp(52px,6.5vw,101px);line-height:1.03;letter-spacing:-.075em}
+h1 span{display:block;color:var(--blue)}
+.hero-aside{border-left:2px solid var(--clay);padding:2px 0 3px 23px;margin-bottom:5px}
+.hero-aside p{font-size:17px;line-height:1.7;max-width:360px}
+.actions{display:flex;align-items:center;flex-wrap:wrap;gap:20px;margin-top:27px}
+.primary{background:var(--blue);color:var(--paper);padding:13px 20px;border-radius:4px;font-size:14px;font-weight:700;display:inline-flex;align-items:center;justify-content:center;transition:background .2s}
+.primary:hover{background:#24394f}
+.text-link{font-size:14px;font-weight:700;border-bottom:1px solid var(--blue);padding-bottom:3px;color:var(--blue)}
+.text-link:hover{border-color:var(--clay);color:#81513e}
+.work{border-top:1px solid var(--rule);padding:45px 0 80px}
+.section-head{display:flex;justify-content:space-between;align-items:flex-end;gap:25px;margin-bottom:25px}
+.section-head h2{font-size:clamp(34px,4vw,54px)}
+.section-head p{max-width:385px;color:var(--muted);font-size:15px}
+.bento{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:18px}
+.project{border-radius:9px;border:1px solid #cdd1d3;background:#fff;overflow:hidden;display:flex;flex-direction:column}
+.project.wide{grid-column:span 7}
+.project.narrow{grid-column:span 5}
+.project.half{grid-column:span 6}
+.visual{min-height:210px;flex:1;display:grid;place-items:center;padding:24px;background:var(--visual);position:relative}
+.project:first-child .visual,.project:nth-child(2) .visual{min-height:280px}
+.placeholder{width:min(78%,325px);min-height:126px;display:flex;justify-content:center;align-items:center;flex-direction:column;border:1px dashed var(--placeholder-border);border-radius:5px;text-align:center;padding:17px;gap:5px;color:var(--placeholder-ink)}
+.placeholder svg{width:27px;height:27px;opacity:.85;margin-bottom:4px}
+.placeholder strong{font-size:13px;font-weight:700}
+.placeholder small{font-size:12px;line-height:1.5}
+.project-info{padding:22px 24px 24px;display:flex;flex-direction:column;align-items:flex-start;gap:7px;min-height:146px;flex-shrink:0}
+.category{font-size:11px;color:var(--blue);letter-spacing:.12em;text-transform:uppercase;font-weight:700}
+.case-link{margin-top:5px}.project h3 a:hover{color:var(--blue)}.project h3{font-size:clamp(21px,2.1vw,29px)}
+.project-info p{color:var(--muted);font-size:14px;line-height:1.55}
+.blue{--visual:#DDE3E8;--placeholder-border:#7a8b9d;--placeholder-ink:#354C65}
+.clay{--visual:#E9DAD1;--placeholder-border:#a0715d;--placeholder-ink:#704633}
+.stone{--visual:#E8E6DF;--placeholder-border:#94968c;--placeholder-ink:#565a52}
+.navy{--visual:#354C65;--placeholder-border:#91a2b5;--placeholder-ink:#F7F6F2}
+.steel{--visual:#CBD6E0;--placeholder-border:#7a8b9d;--placeholder-ink:#354C65}
+.warm{--visual:#E2DAD3;--placeholder-border:#a18b7d;--placeholder-ink:#634b3d}
+.about{border-top:1px solid var(--rule);padding:60px 0 75px;display:grid;grid-template-columns:1fr 1fr;gap:65px}
+.about h2{font-size:clamp(36px,4vw,58px); margin-bottom:23px}
+.about p{max-width:640px;color:var(--muted);margin-bottom:20px}
+.expertise{display:grid;gap:0;border-top:1px solid var(--rule)}
+.expertise-item{padding:18px 0;border-bottom:1px solid var(--rule);display:grid;grid-template-columns:1fr;gap:5px}
+.expertise h3{font-size:23px;letter-spacing:-.035em}
+.expertise p{font-size:14px;margin:0}
+.footer{background:var(--ink);color:var(--paper);padding:58px 0 28px}
+.footer-grid{display:grid;grid-template-columns:1fr auto;align-items:center;gap:30px;padding-bottom:45px}
+.footer h2{font-size:clamp(36px,5vw,65px)}
+.footer p{margin-top:12px;color:#CDD1D7;max-width:520px}
+.footer-links{display:flex;flex-wrap:wrap;gap:14px}
+.footer-links a{font-size:14px;font-weight:700;border:1px solid #959CA4;border-radius:4px;padding:12px 18px}
+.footer-links a:hover{background:var(--paper);color:var(--ink)}
+.footer-bottom{padding-top:21px;border-top:1px solid #555B63;display:flex;justify-content:space-between;align-items:center;color:#C2C8CE;font-size:13px}
+.footer-brand{display:flex;align-items:center;gap:11px}
+.footer-brand img{width:38px;height:38px;border-radius:3px}
+@media(max-width:1050px){.wrap{width:calc(100% - 64px)}.hero{grid-template-columns:1fr;gap:29px;padding:56px 0}.hero-aside{max-width:630px}.hero-aside p{max-width:100%}.about{gap:38px}.nav{gap:22px}}
+@media(max-width:700px){.wrap{width:calc(100% - 36px)}.header-inner{min-height:0;padding:15px 0;flex-wrap:wrap;gap:12px}.brand img{width:46px;height:46px}.brand-text{font-size:17px}.nav{width:100%;justify-content:space-between;gap:12px;font-size:13px}.nav-contact{padding:6px 12px!important}.hero{padding:40px 0 45px;gap:25px}h1{font-size:clamp(39px,10vw,60px);letter-spacing:-.065em}.eyebrow{font-size:11px;margin-bottom:17px}.hero-aside{padding-left:15px}.hero-aside p{font-size:16px}.actions{margin-top:16px;gap:16px}.work{padding:32px 0 50px}.section-head{align-items:flex-start;flex-direction:column;gap:9px}.bento{display:flex;flex-direction:column;gap:14px}.visual,.project:first-child .visual,.project:nth-child(2) .visual{min-height:200px}.project-info{min-height:0;padding:17px 18px 20px}.about{grid-template-columns:1fr;gap:25px;padding:42px 0}.footer{padding:38px 0 20px}.footer-grid{grid-template-columns:1fr;gap:22px;padding-bottom:30px}.footer-bottom{gap:12px}.footer-links{gap:8px}.footer-links a{padding:10px 12px}.footer-brand img{width:33px;height:33px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important}}
+.analytics-cover img{display:block;width:100%;height:auto;object-fit:contain;border:1px solid #a9b6c2;border-radius:4px;box-shadow:0 5px 18px #354c6530}.analytics-cover:hover img{border-color:#354C65}
+.vision-cover img{display:block;width:100%;height:auto;object-fit:contain;border:1px solid #a9b6c2;border-radius:4px;box-shadow:0 5px 18px #18283b65}.vision-cover:hover img{border-color:#f7f6f2}
+.rugby-cover img{display:block;width:100%;height:auto;object-fit:contain;border:1px solid #a9b6c2;border-radius:4px;box-shadow:0 5px 18px #354c6530}.rugby-cover:hover img{border-color:#354C65}
+.aisle-cover .aisle-logo-frame{width:100%;aspect-ratio:16/9;overflow:hidden;background:white;border:1px solid #c6bdb3;border-radius:4px;box-shadow:0 5px 18px #354c6520}.aisle-cover img{display:block;width:100%;height:100%;object-fit:cover;object-position:center 48%}.aisle-cover:hover .aisle-logo-frame{border-color:#354C65}.newsletter-cover .newsletter-thumb{width:100%;height:210px;overflow:hidden;border:1px solid #aeb6bc;border-radius:4px;box-shadow:0 5px 18px #354c6520;background:white;position:relative}.newsletter-cover iframe{border:0;pointer-events:none;position:absolute;top:0;left:0;width:200%;height:420px;transform:scale(.5);transform-origin:top left}.newsletter-cover:hover .newsletter-thumb{border-color:#354C65}.social-cover{display:flex!important;justify-content:center;align-items:center;gap:14px;padding:18px!important;overflow:hidden}.social-cover img{width:46%;height:100%;object-fit:contain;max-height:250px;min-width:0;filter:drop-shadow(0 4px 7px #2223)}@media(max-width:600px){.social-cover{gap:8px;padding:10px!important}}
+/* About: editorial portrait and biography, followed by a three-card capability grid. */
+.about{grid-template-columns:minmax(0,.68fr) minmax(0,1.32fr);gap:18px 38px;align-items:start;padding:60px 0 75px;scroll-margin-top:24px}
+.about-heading{grid-column:1/-1;margin-bottom:3px}.about-heading .eyebrow{margin-bottom:12px}.about-heading h2{margin-bottom:0}
+.about-portrait{position:relative;background:var(--mist);border:1px solid var(--rule);border-radius:8px;overflow:hidden;max-width:380px;width:100%;align-self:center}.about-portrait img{width:100%;height:auto;display:block}.about-portrait:after{content:"";position:absolute;bottom:0;right:0;width:36px;height:36px;background:var(--clay)}
+.about-bio{background:#fff;border:1px solid var(--rule);border-radius:8px;display:flex;flex-direction:column;justify-content:center;padding:34px 36px;min-width:0;align-self:stretch}
+.about-bio h3{font-size:clamp(27px,3.1vw,41px);color:var(--blue);margin-bottom:18px}.about-bio p{font-size:16px;line-height:1.72;max-width:700px;margin-bottom:16px}.about-bio p:last-of-type{margin-bottom:0}
+.about-actions{display:flex;align-items:center;flex-wrap:wrap;gap:16px 22px;margin-top:25px}
+.about .expertise{grid-column:1/-1;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;border:0;margin-top:0}.about .expertise-item{background:var(--mist);border:1px solid #cbd4da;border-radius:8px;padding:23px 24px;gap:9px}.about .expertise h3{font-size:clamp(20px,2vw,25px);color:var(--blue)}.about .expertise p{font-size:15px;margin:0;line-height:1.6}
+@media(min-width:1051px){.about-portrait{max-width:none;width:100%;align-self:stretch;display:flex;align-items:center;background:#555}.about-portrait img{width:100%;height:100%;object-fit:contain;position:absolute;inset:0}.about-portrait{aspect-ratio:5/7;align-self:start}.about-bio{min-height:100%;align-self:stretch}}
+@media(max-width:1050px){.about{grid-template-columns:minmax(0,.7fr) minmax(0,1.3fr);gap:18px 24px}.about-bio{padding:25px}.about .expertise-item{padding:19px}}
+@media(max-width:760px){.about{grid-template-columns:1fr;gap:16px;padding:42px 0}.about-heading{margin-bottom:2px}.about-portrait{max-width:340px;justify-self:start}.about-bio{padding:23px 20px}.about .expertise{grid-template-columns:1fr;gap:12px}.about .expertise-item{padding:20px}}
+
+/* Shared accessibility and responsive refinements */
+.skip:focus-visible{top:8px;z-index:100;outline:3px solid var(--ink);outline-offset:3px}
+main:focus{outline:none}
+:focus-visible{outline:3px solid #354C65;outline-offset:4px}
+.footer a:focus-visible,.hero-visual a:focus-visible{outline-color:#F7F6F2}
+a.primary, a.live-link, a.newsletter-button, a.related-link, .tab, .contact-link, .nav-contact, .footer-links a, .dialog-toolbar button, #slide-prev, #slide-next, #slide-select, #metric-select{min-height:44px;box-sizing:border-box}
+nav,.nav{flex-wrap:wrap}
+.tabpanel>* , .process>*, .meta>*, .split>*, .reflection>*, .deliverables>*, .project-outcomes>*, .pending>*{min-width:0}
+img,iframe{max-width:100%}
+.image-dialog{overflow:auto;max-width:calc(100% - 24px)}
+.image-dialog img{flex:0 1 auto;min-height:0}
+.dialog-toolbar{flex-shrink:0}
+.newsletter-thumb iframe{max-width:none}
+@media(max-width:760px){
+ .wrap{max-width:calc(100% - 36px)}
+ h1,h2,h3,.meta dd,.breadcrumb,.project-info p{overflow-wrap:break-word}
+ .header-inner{gap:12px}
+ nav,.nav{gap:8px 12px;justify-content:space-between}
+ nav a,.nav a{min-height:44px;display:inline-flex;align-items:center}
+ .breadcrumb{flex-wrap:wrap}
+ .meta{gap:16px 12px}
+ .tabs{gap:0}.tab{flex:1 1 auto;padding-inline:12px}
+ .bottom-nav{flex-wrap:wrap}
+ .footer-inner,.footer-bottom{flex-wrap:wrap}
+}
+@media(max-width:380px){
+ .wrap{width:calc(100% - 28px);max-width:calc(100% - 28px)}
+ .hero{gap:18px}
+ h1{font-size:clamp(34px,10vw,48px)}
+ .mock-body{grid-template-columns:1fr 1fr}
+ .hero-visual{padding-inline:10px}
+ .meta{grid-template-columns:1fr 1fr}
+ .tab{padding-inline:8px}
+ .dialog-toolbar{flex-wrap:wrap}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important}}
+
+</style>
+<link rel="canonical" href="./">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Makayla Gleeson — Portfolio">
+<meta property="og:title" content="Makayla Gleeson | Marketing Intelligence &amp; Creative Portfolio">
+<meta property="og:description" content="Explore Makayla Gleeson’s marketing portfolio: campaign analytics, social media, email marketing, branding, web experiences and presentation design.">
+<meta property="og:url" content="./">
+<meta property="og:image" content="./about-images/makayla-gleeson.webp">
+<meta property="og:image:alt" content="Professional headshot of Makayla Gleeson">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Makayla Gleeson | Marketing Intelligence &amp; Creative Portfolio">
+<meta name="twitter:description" content="Explore Makayla Gleeson’s marketing portfolio: campaign analytics, social media, email marketing, branding, web experiences and presentation design.">
+<meta name="twitter:image" content="./about-images/makayla-gleeson.webp">
+<meta name="twitter:image:alt" content="Professional headshot of Makayla Gleeson">
+<meta name="theme-color" content="#354C65">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ProfilePage", "url": "./", "name": "Makayla Gleeson | Marketing Intelligence & Creative Portfolio", "description": "Explore Makayla Gleeson’s marketing portfolio: campaign analytics, social media, email marketing, branding, web experiences and presentation design.", "mainEntity": {"@type": "Person", "@id": "./#makayla", "name": "Makayla Gleeson", "url": "./", "image": "./about-images/makayla-gleeson.webp", "sameAs": ["https://www.linkedin.com/in/makayla-gleeson/"], "jobTitle": "Marketing and Communications Graduate Assistant"}}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="header">
+<div class="wrap header-inner">
+<a class="brand" href="#main" aria-label="Makayla Gleeson home"><img src="logo.svg" alt=""><span class="brand-text">Makayla<br>Gleeson.</span></a>
+<nav class="nav" aria-label="Main navigation"><a href="#work">Work</a><a href="#about">About</a><a href="https://docs.google.com/document/d/1BnjSHul3Ji1xuBC7Sg_996-34LcEXGKTSrmFnJSGgiM/edit?usp=sharing" target="_blank" rel="noopener noreferrer">Résumé</a><a class="nav-contact" href="#contact">Contact</a></nav>
+</div>
+</header>
+<main id="main" tabindex="-1">
+<div class="wrap">
+<section class="hero" aria-labelledby="hero-title">
+<div><p class="eyebrow"><span class="dot"></span>Digital marketing &amp; intelligence</p><h1 id="hero-title">Creative thinking. <span>Analytical precision.</span></h1></div>
+<div class="hero-aside"><p>I'm Makayla Gleeson. I combine marketing intelligence, strategic communication and creative design to turn insights into meaningful digital experiences.</p><div class="actions"><a class="primary" href="#work">Explore my work</a><a class="text-link" href="https://docs.google.com/document/d/1BnjSHul3Ji1xuBC7Sg_996-34LcEXGKTSrmFnJSGgiM/edit?usp=sharing" target="_blank" rel="noopener noreferrer">View résumé</a></div></div>
+</section>
+<section class="work" id="work" aria-labelledby="work-title">
+<div class="section-head"><h2 id="work-title">Selected work.</h2><p>From campaign analytics to creative experiences, a look at the ways I approach marketing.</p></div>
+<div class="bento">
+<article class="project wide blue"><a class="visual analytics-cover" href="campaign-analytics.html" aria-label="View 2026 Midterm Campaign Analytics"><img src="analytics-images/campaign-performance-summary.webp" width="2048" height="1083" alt="Excel campaign performance dashboard comparing two voter education campaigns" loading="lazy"></a><div class="project-info"><span class="category">Marketing intelligence · Excel</span><h3><a href="campaign-analytics.html">2026 Midterm Campaign Analytics</a></h3><p>Campaign performance, engagement analysis and dashboard development.</p><a class="text-link case-link" href="campaign-analytics.html" aria-label="View 2026 Midterm Campaign Analytics case study">View case study</a></div></article>
+<article class="project narrow clay"><a class="visual social-cover" href="social-impact.html" aria-label="View Office for Social Impact case study"><img src="social-images/community-connectors-flyer.webp" alt="Community Connectors recruitment flyer" loading="lazy"><img src="social-images/bmore-engaged.webp" alt="B’More Engaged site visit recap" loading="lazy"></a><div class="project-info"><span class="category">Social media · Content</span><h3><a href="social-impact.html">Office for Social Impact</a></h3><p>Event promotion and community engagement communications.</p><a class="text-link case-link" href="social-impact.html" aria-label="View Social Media &amp; Content Creation case study">View case study</a></div></article>
+<article class="project narrow stone"><a class="visual newsletter-cover" href="newsletter-design.html" aria-label="View Pathways to Social Change case study"><div class="newsletter-thumb"><iframe src="newsletter-images/cover.html" title="October 2026 newsletter cover" sandbox referrerpolicy="no-referrer" loading="lazy" tabindex="-1" aria-hidden="true"></iframe></div></a><div class="project-info"><span class="category">Email marketing · Design</span><h3><a href="newsletter-design.html">Pathways to Social Change</a></h3><p>Monthly newsletter production, HTML development and email distribution for Towson University’s Office for Social Impact.</p><a class="text-link case-link" href="newsletter-design.html" aria-label="View Pathways to Social Change case study">View case study</a></div></article>
+<article class="project wide navy"><a class="visual vision-cover" href="launching-my-career.html" aria-label="View Preparing to Launch 2027"><img src="vision-images/opening.jpg" width="1363" height="936" alt="Opening screen of the illustrated 2027 career vision board" loading="lazy"></a><div class="project-info"><span class="category">Web design · Digital experiences</span><h3><a href="launching-my-career.html">Preparing to Launch 2027</a></h3><p>An interactive vision board exploring professional goals through visual storytelling.</p><a class="text-link case-link" href="launching-my-career.html" aria-label="View Preparing to Launch 2027 case study">View case study</a></div></article>
+<article class="project half warm"><a class="visual aisle-cover" href="aisle-encounters.html" aria-label="View Aisle Encounters case study"><div class="aisle-logo-frame"><img src="aisle-images/aisle-encounters.webp" width="2000" height="2000" alt="Aisle Encounters: Use As Directed original brand logo" loading="lazy"></div></a><div class="project-info"><span class="category">Brand identity · Editorial strategy</span><h3><a href="aisle-encounters.html">Aisle Encounters</a></h3><p>Independent editorial brand concept exploring retail culture, consumer behavior and unexpected encounters.</p><a class="text-link case-link" href="aisle-encounters.html" aria-label="View Aisle Encounters case study">View case study</a></div></article>
+<article class="project half steel"><a class="visual rugby-cover" href="rugby-101.html" aria-label="View Rugby 101"><img src="rugby-images/slide-01-corrected.jpg" width="1600" height="900" alt="Rugby 101 presentation cover with photo of a scrum" loading="lazy"></a><div class="project-info"><span class="category">Presentation design · Visual communication</span><h3><a href="rugby-101.html">Rugby 101</a></h3><p>Humor and visual storytelling make an unfamiliar sport approachable for new players.</p><a class="text-link case-link" href="rugby-101.html" aria-label="View Rugby 101 case study">View case study</a></div></article>
+</div>
+</section>
+<section class="about" id="about" aria-labelledby="about-title">
+<div class="about-heading"><p class="eyebrow"><span class="dot"></span>About me</p><h2 id="about-title">Curiosity meets capability.</h2></div>
+<div class="about-portrait"><img src="about-images/makayla-gleeson.webp" alt="Professional headshot of Makayla Gleeson" width="1462" height="2048" loading="lazy"></div>
+<div class="about-bio">
+<h3>Hi, I’m Makayla Gleeson.</h3>
+<p>I’m a marketing intelligence graduate student and marketing communications professional who enjoys connecting the dots between what people do, why they do it, and how we can communicate with them more effectively.</p>
+<p>My background in political science and public policy taught me to approach questions from multiple perspectives, think critically about information, and communicate complex ideas clearly. Today, I apply those skills as a Marketing and Communications Graduate Assistant with Towson University’s Office for Social Impact, where I create campaign materials, develop newsletters, and analyze digital engagement.</p>
+<p>I'm pursuing an M.S. in Marketing Intelligence at Towson University, with an expected graduation in May 2028. I’m especially interested in the intersection of research, strategy, and creative execution: using evidence to inform ideas, and turning those ideas into work that is both meaningful and memorable.</p>
+<div class="about-actions"><a class="primary" href="https://docs.google.com/document/d/1BnjSHul3Ji1xuBC7Sg_996-34LcEXGKTSrmFnJSGgiM/edit?usp=sharing" target="_blank" rel="noopener noreferrer">View my résumé</a><a class="text-link" href="https://www.linkedin.com/in/makayla-gleeson/" target="_blank" rel="noopener noreferrer">Connect on LinkedIn</a></div>
+</div>
+<div class="expertise" aria-label="Core capabilities"><div class="expertise-item"><h3>Marketing intelligence</h3><p>Research, campaign measurement, data analysis and visualization.</p></div><div class="expertise-item"><h3>Marketing strategy</h3><p>Audience understanding, campaign planning and strategic communication.</p></div><div class="expertise-item"><h3>Creative execution</h3><p>Brand identity, digital content, email, web and presentation design.</p></div></div>
+</section>
+</div>
+</main>
+<footer class="footer" id="contact">
+<div class="wrap"><div class="footer-grid"><div><h2>Let's connect.</h2><p>I'd love to connect with professionals who value thoughtful strategy, creative ideas and data-informed marketing.</p></div><div class="footer-links"><a href="mailto:MakaylaRGleeson@gmail.com">Email me</a><a href="https://www.linkedin.com/in/makayla-gleeson/" target="_blank" rel="noopener noreferrer">LinkedIn</a></div></div>
+<div class="footer-bottom"><span class="footer-brand"><img src="logo.svg" alt="">Makayla Gleeson</span><span>© 2026 Makayla Gleeson</span></div></div>
+</footer>
+</body>
+</html>
